@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: #f4f6f8;
+    color: #333;
+    padding: 20px;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    background-color: #fff;
+    padding: 30px; 
+    padding-left: 30px; 
+    padding-right: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .dash {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  
+  .text h1 {
+    font-size: 28px;
+    color: #0d1423;
+    font-weight: 600;
+  }
+  
+  button {
+    background-color: #0d1423;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  button:hover {
+    background-color: #1a242f;
+  }
+
+  .button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  
+  .slots table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .slots th,.slots td
+   {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .slots th {
+    background-color: #ecf0f1;
+    font-weight: 600;
+    color: #0d1423;
+  }
+  
+  .insert {
+    margin-top: 20px;
+    text-align: right;
+  }
+  
+  .slots .update,.delete
+  {
+    display: inline-block;
+  }
